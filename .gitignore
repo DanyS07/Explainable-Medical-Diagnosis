@@ -3,5 +3,9 @@ __pycache__/
 venv/
 .env
 data/raw/*
+!data/raw/*.dvc
 data/processed/*
 .ipynb_checkpoints/
+*.pth
+*.jpg
+artifacts/
